@@ -4,7 +4,7 @@
 * To gain more online customer including locals, by including online shopping.
 * To encourage customers to shop more by showcasing the plants high quality images on the website.
 * To establish trust among the visitors, by adding plant care guides, gardening tips and advices on creating arrangements.
-## User Personas
+## User personas
 ## John
 John is 40 years old and an owner of a restaurant, he is fond of indoor plants and wants to add green spaces to the restaurant which can significantly improve the overall atmosphere of the restaurant. This will create a positive impression among the customers.
 ## Robert
