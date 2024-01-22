@@ -32,7 +32,7 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 * Social media links (Facebook, Instagram etc)
 * Copyright information
 * Disclaimer and Privacy policy.
-### Home
+### Homepage
 1. Hero section
 2. Our services
 3. Why choose us
