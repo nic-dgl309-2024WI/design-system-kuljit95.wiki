@@ -20,7 +20,7 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 * Need someone to take care of the garden or lawn ?
 * Register now to get 20% discount on your first order.
 * Sign up now and get free gardening guide.
-## Content Outline
+## Content outline
 ### Universal content
 1. Header
 * Logo
