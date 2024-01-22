@@ -41,7 +41,7 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 6. Call to Action
 ### About Us
 1. Hero banner
-2. Left image, right about copy text.
+2. Our team (Left image, right about copy text)
 3. Call to Action
 ### Product List 
 1. Hero banner
