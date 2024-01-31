@@ -45,7 +45,11 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 * Category Title
 * Product Grid with Plant Information
 5. Product Category 2(Sub Pages)
+* Category Title
+* Product Grid with Plant Information
 6. Product Category 3(Sub Pages)
+* Category Title
+* Product Grid with Plant Information
 7. Learn, Educate and Bloom with us (CTA)
 ### Gifts and Certificates
 1. Hero banner
