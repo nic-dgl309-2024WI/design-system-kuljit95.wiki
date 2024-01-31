@@ -12,7 +12,7 @@ Robert is 30 years old event planner, he wants flowers for decoration indoor as 
 ## Jasmine
 Jasmine is 25 years old botany student, she is fond of flowers. She is conducting seminars in college on plants where she discusses how anyone can grow plants efficiently and how anyone can maintain his/her garden.
 ## Need Statements
-John needs flowers to enhance the overall atmosphere of his restaurant.<br>
+John, a restaurant owner needs a way to purchase a different kinds of plants so that he can enhance the overall atmosphere of his restaurant.<br>
 Robert needs Plants to decorate his venue with flowers, indoor plants and outdoor plants as well.<br>
 Jasmine needs to get flowers/plants so that she can educate people on how we can manage everything regarding plants.
 ## Call to actions 
