@@ -24,33 +24,29 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 ### Universal content
 1. Header
 * Logo
-* Navigation bar (Home, About Us, Product List, Photo Gallery, Gifts and Certificates, FAQ's and Contact Us)
-* Mobile number buttons
+* Menu bar (Home, Products, Resources, About, Contact Us)
+* Search bar
+* Call now button(inquary)
 2. Footer
 * Logo
-* Address (Location)
-* Social media links (Facebook, Instagram etc)
-* Copyright information
-* Disclaimer and Privacy policy.
+* Opening hours
+* Social media icons (Facebook, Instagram etc)
 ### Homepage
 1. Hero section
-2. Our services
-3. Why choose us
-4. Testimonials
-5. Map
-6. Call to Action
-### About Us
-1. Hero banner
-2. Our team (Left image, right about copy text)
-3. Call to Action
-### Product List 
-1. Hero banner
-2. Product grid with images 
-3. Call to Action
-### Photo gallery
-1. Hero banner
-2. Photo grid
-3. Call to Action
+2. Our Products section
+3. Why choose us section
+4. Testimonials section
+5. Book a tour of our Outback nursery (CTA)
+### Products
+1. Featured Products section
+2. Best Seller Products section
+3. Annette's Favourites section
+4. Product Category 1(Sub Pages)
+* Category Title
+* Product Grid with Plant Information
+5. Product Category 2(Sub Pages)
+6. Product Category 3(Sub Pages)
+7. Learn, Educate and Bloom with us (CTA)
 ### Gifts and Certificates
 1. Hero banner
 2. Gift vouchers
