@@ -13,8 +13,8 @@ Robert is 30 years old event planner, he wants flowers for decoration indoor as 
 Jasmine is 25 years old botany student, she is fond of flowers. She is conducting seminars in college on plants where she discusses how anyone can grow plants efficiently and how anyone can maintain his/her garden.
 ## Need Statements
 John, a restaurant owner needs a way to purchase a different kinds of plants so that he can enhance the overall atmosphere of his restaurant.<br>
-Robert needs Plants to decorate his venue with flowers, indoor plants and outdoor plants as well.<br>
-Jasmine needs to get flowers/plants so that she can educate people on how we can manage everything regarding plants.
+Robert, a event planner needs a way to buy Plants so that he can decorate his venue with flowers, indoor plants and outdoor plants as well.<br>
+Jasmine, a botany student needs a way to get flowers/plants so that she can educate people on how we can manage everything regarding plants.
 ## Call to actions 
 * Book a tour of our Outback nursery 
 * Learn, Educate and Bloom with us 
