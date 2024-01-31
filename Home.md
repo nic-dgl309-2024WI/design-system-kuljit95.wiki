@@ -16,8 +16,10 @@ John needs flowers to enhance the overall atmosphere of his restaurant.<br>
 Robert needs Plants to decorate his venue with flowers, indoor plants and outdoor plants as well.<br>
 Jasmine needs to get flowers/plants so that she can educate people on how we can manage everything regarding plants.
 ## Call to actions 
-* Register now, for all your gardening needs.
-* Need someone to take care of the garden or lawn ?
+* Book a tour of our Outback nursery 
+* Learn, Educate and Bloom with us 
+* Schedule a visit - Start Learning!!
+* Explore more about Outback Nursery
 * Register now to get 20% discount on your first order.
 * Sign up now and get free gardening guide.
 ## Content outline
@@ -51,17 +53,20 @@ Jasmine needs to get flowers/plants so that she can educate people on how we can
 * Category Title
 * Product Grid with Plant Information
 7. Learn, Educate and Bloom with us (CTA)
-### Gifts and Certificates
-1. Hero banner
-2. Gift vouchers
-3. Certificates
-4. Call to Action
-### FAQ's
-1. Hero banner
-2. FAQ's
-3. Call to Action
+### Resources
+1. Gift vouchers section
+2. Certificates section
+3. FAQ's section
+4. Schedule a visit - Start Learning!! (CTA)
+### About
+1. Our Story section
+2. Our Mission section
+3. Our Team section
+4. Success Stories section
+5. Explore more about Outback Nursery (CTA)
 ### Contact us
-1. Hero banner
-2. Address, Contact information and contact form
-3. Map
+1. Contact Form section 
+2. Address section 
+3. Contact information section
+3. Map section
 
