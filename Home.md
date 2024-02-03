@@ -35,38 +35,38 @@ Jasmine, a botany student needs a way to get flowers/plants so that she can educ
 * Social media icons (Facebook, Instagram etc)
 ### Homepage
 1. Hero section
-2. Our Products section
-3. Why choose us section
-4. Testimonials section
+2. Our Products (section)
+3. Why choose us (section)
+4. Testimonials (section)
 5. Book a tour of our Outback nursery (CTA)
 ### Products
-1. Featured Products section
-2. Best Seller Products section
-3. Annette's Favourites section
-4. Product Category 1(Sub Pages)
+1. Featured Products (section)
+2. Best Seller Products (section)
+3. Product Category 1 (Sub Pages)
 * Category Title
 * Product Grid with Plant Information
-5. Product Category 2(Sub Pages)
+4. Product Category 2 (Sub Pages)
 * Category Title
 * Product Grid with Plant Information
-6. Product Category 3(Sub Pages)
+5. Product Category 3 (Sub Pages)
 * Category Title
 * Product Grid with Plant Information
-7. Learn, Educate and Bloom with us (CTA)
+6. Learn, Educate and Bloom with us (CTA)
 ### Resources
-1. Gift vouchers section
-2. Certificates section
-3. FAQ's section
+1. Annette's Favourites (section)
+1. Gift vouchers (section)
+2. Certificates (section)
+3. FAQ's (section)
 4. Schedule a visit - Start Learning!! (CTA)
 ### About
-1. Our Story section
-2. Our Mission section
-3. Our Team section
-4. Success Stories section
+1. Our Story (section)
+2. Our Mission (section)
+3. Our Team (section)
+4. Success Stories (section)
 5. Explore more about Outback Nursery (CTA)
 ### Contact us
-1. Contact Form section 
-2. Address section 
-3. Contact information section
-3. Map section
+1. Contact Form (section)
+2. Address (section) 
+3. Contact information (section)
+3. Map (section)
 
