@@ -51,13 +51,14 @@ Jasmine, a botany student needs a way to get flowers/plants so that she can educ
 5. Product Category 3 (Sub Pages)
 * Category Title
 * Product Grid with Plant Information
-6. Learn, Educate and Bloom with us (CTA)
+6. Sales and Delivery (section)
+7. Learn, Educate and Bloom with us (CTA)
 ### Resources
 1. Annette's Favourites (section)
-1. Gift vouchers (section)
-2. Certificates (section)
-3. FAQ's (section)
-4. Schedule a visit - Start Learning!! (CTA)
+2. Gift vouchers (section)
+3. Certificates (section)
+4. FAQ's (section)
+5. Schedule a visit - Start Learning!! (CTA)
 ### About
 1. Our Story (section)
 2. Our Mission (section)
@@ -68,5 +69,5 @@ Jasmine, a botany student needs a way to get flowers/plants so that she can educ
 1. Contact Form (section)
 2. Address (section) 
 3. Contact information (section)
-3. Map (section)
+4. Map (section)
 
